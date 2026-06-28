@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .container {
+            display: flex;
+            gap: 30px;
+            padding: 30px;
+        }
+
+        #cartItems {
+            flex: 2;
+        }
+
+        .cartCard {
+            display: flex;
+            gap: 20px;
+            align-items: center;
+            background: white;
+            margin-bottom: 20px;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 5px 10px rgba(0, 0, 0, .1);
+        }
+
+        .cartCard img {
+            width: 150px;
+            height: 150px;
+            object-fit: contain;
+        }
+
+        .details {
+            flex: 1;
+        }
+
+        .qty {
+            display: flex;
+            gap: 10px;
+            align-items: center;
+            margin-top: 10px;
+        }
+
+        .qty button {
+            padding: 5px 12px;
+            cursor: pointer;
+        }
+
+        .remove {
+            background: red;
+            color: white;
+            border: none;
+            padding: 8px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+
+        #bill {
+            flex: 1;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            height: fit-content;
+            box-shadow: 0 5px 10px rgba(0, 0, 0, .1);
+        }
+
+        #bill h2 {
+            margin: 15px 0;
+        }
+
+        #checkout {
+            width: 100%;
+            padding: 12px;
+            background: green;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <header>
+
+        <h1>
+            <img src="mylogo.jpg" alt="Logo" class="logo" style="width: 30px; height: auto;">
+        </h1>
+
+        <button onclick="window.location.href='index.html'">
+
+            Home
+
+        </button>
+
+    </header>
+
+    <div class="container">
+
+        <div id="cartItems"></div>
+
+        <div id="bill"></div>
+
+    </div>
+
+    <script src="cart.js"></script>
+
+</body>
+
+</html>
